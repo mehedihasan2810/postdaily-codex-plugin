@@ -73,7 +73,8 @@ choose workspaces and an access level; after that the tools just work.
 ## Access levels
 
 A connection is Full access, Drafts only or Read only, and only sees the tools
-its level allows. If a tool you need is missing, tell the user to reconnect
-with a higher level and choose it on PostDaily's consent page — in ChatGPT by
-reconnecting the plugin, in Codex with `codex mcp logout postdaily`, then
-`codex mcp login postdaily`.
+its level allows. If a tool or a workspace you need is missing, tell the user
+to open https://www.postdaily.app/settings/agents, select **Edit** next to
+ChatGPT or Codex and choose a higher level or tick the workspace. It applies
+on the next request. Don't tell them to disconnect or reconnect for this. If a
+tool is still missing afterwards, ask them to start a new chat or session.
