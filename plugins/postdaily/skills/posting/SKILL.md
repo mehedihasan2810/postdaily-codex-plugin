@@ -1,6 +1,6 @@
 ---
 name: posting
-description: Use when the user wants to write, draft, schedule, publish, reschedule, cancel or check social media posts with PostDaily (Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky, Mastodon), or asks about their PostDaily queue, channels or analytics.
+description: Use when the user wants to write, draft, schedule, publish, reschedule, cancel or check social media posts with PostDaily (Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky, Mastodon), or asks about their PostDaily queue, channels or analytics.
 ---
 
 # Posting with PostDaily
@@ -74,7 +74,8 @@ choose workspaces and an access level; after that the tools just work.
 
 A connection is Full access, Drafts only or Read only, and only sees the tools
 its level allows. If a tool or a workspace you need is missing, tell the user
-to open https://www.postdaily.app/settings/agents, select **Edit** next to
-ChatGPT or Codex and choose a higher level or tick the workspace. It applies
-on the next request. Don't tell them to disconnect or reconnect for this. If a
-tool is still missing afterwards, ask them to start a new chat or session.
+to open https://www.postdaily.app/settings/agents, open the **⋯** menu next to
+ChatGPT or Codex, choose **Change access…** and pick a higher level or tick the
+workspace. It applies on the next request. Don't tell them to disconnect or
+reconnect for this. If a tool is still missing afterwards, ask them to start a
+new chat or session.

@@ -1,9 +1,8 @@
 # PostDaily for Codex and ChatGPT
 
 Draft, schedule and publish social media posts from Codex or ChatGPT with
-[PostDaily](https://www.postdaily.app) — Instagram, Facebook, TikTok, YouTube,
-X, Threads, Pinterest, Bluesky and Mastodon (LinkedIn is waiting for
-LinkedIn's approval).
+[PostDaily](https://www.postdaily.app) — Instagram, Facebook, TikTok, YouTube, LinkedIn,
+X, Threads, Pinterest, Bluesky and Mastodon.
 
 You need a PostDaily account — every plan includes AI agent access.
 

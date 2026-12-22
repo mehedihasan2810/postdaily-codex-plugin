@@ -1,7 +1,7 @@
 {
   "name": "postdaily",
-  "version": "1.1.10",
-  "description": "Draft, schedule and publish social posts with PostDaily — Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon.",
+  "version": "1.1.11",
+  "description": "Draft, schedule and publish social posts with PostDaily — Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon.",
   "author": {
     "name": "PostDaily",
     "email": "support@postdaily.app",
@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "PostDaily",
     "shortDescription": "Schedule social media posts",
-    "longDescription": "PostDaily is a social media scheduler for businesses, marketing teams and creators. Connect it and ask in plain words to draft, schedule and publish posts to Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon, see what is in your queue, retry posts that failed and review how published posts performed.\n\nBefore saving a post, PostDaily checks it against each network's main limits, such as length, media and thread rules, creates one post per channel and shows a preview. When you connect, you choose what the plugin may do (full access, drafts only or read only) and which workspaces it can use. Publishing a post immediately asks for your confirmation first.\n\nYou need a PostDaily account with at least one connected social channel. Disconnect any time in PostDaily under Settings → AI agents.",
+    "longDescription": "PostDaily is a social media scheduler for businesses, marketing teams and creators. Connect it and ask in plain words to draft, schedule and publish posts to Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon, see what is in your queue, retry posts that failed and review how published posts performed.\n\nBefore saving a post, PostDaily checks it against each network's main limits, such as length, media and thread rules, creates one post per channel and shows a preview. When you connect, you choose what the plugin may do (full access, drafts only or read only) and which workspaces it can use. Publishing a post immediately asks for your confirmation first.\n\nYou need a PostDaily account with at least one connected social channel. Disconnect any time in PostDaily under Settings → AI agents.",
     "developerName": "Galaxyway AI Ltd",
     "category": "Business & Operations",
     "capabilities": ["Read", "Write"],
@@ -96,7 +96,7 @@
         "commerce_description": "None. PostDaily sells nothing in the chat: no prices, plans, upgrades, trials, checkout or payment links. When a workspace reaches a plan limit, the tool only states the limit and says it is changed in PostDaily itself."
       },
       "publication": {
-        "release_notes": "The posting skill now tells people how to change what the plugin may do without reconnecting it: in PostDaily, open Settings, AI agents, select Edit next to the app, then choose the access level or workspaces. Before, it asked them to reconnect. The tools and the server address are unchanged."
+        "release_notes": "LinkedIn is now a supported network, for personal profiles and Company Pages, and the descriptions and skills name it. The posting skill also names the current button for changing what the plugin may do: in PostDaily, open Settings, AI agents, open the menu next to the app and choose Change access. The tools and the server address are unchanged."
       }
     }
   }
